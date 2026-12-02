@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proc_print_baseball",
+  "source_file": "EG-Program.sas",
+  "source_blob_sha": "00eafbe263fbcccc3619bf66db00a960c67d1d3c",
+  "source_commit": "34d8780dd50a9afa48d7cfe7ef72da56e7e95a9b",
+  "notes": "PROC OPTIONS followed by PROC PRINT of sashelp.baseball; script is byte-identical to EG-Program.sas (and EG-Program1.sas); only autoexec.sas (obs cap) added."
+}
