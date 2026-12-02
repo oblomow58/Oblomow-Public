@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-02T09:27:09.529375Z",
+  "_captured_run_id": "r_20df488b3ea2497c8dd3edf9edb4a534",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC OPTIONS: 39 option(s) displayed",
+    "NOTE: PROC PRINT completed: 68 observations printed, 24 variables",
+    "NOTE: There were 68 observations read from the data set SASHELP.BASEBALL."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

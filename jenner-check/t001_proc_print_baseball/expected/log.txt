@@ -1,0 +1,137 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          proc options;run;
+NOTE: PROC OPTIONS 
+
+
+Jenner System Options
+
+OBS=100
+     Specifies the last observation to process
+
+FIRSTOBS=1
+     Specifies the first observation to process
+
+MAXOBS=MAX
+     Hard ceiling on total observations read (security/testing)
+
+REPLACE
+     Specifies whether to replace permanent data sets
+
+YEARCUTOFF=1940
+     Specifies the first year of a 100-year span for two-digit year cutoff
+
+DATESTYLE=MDY
+     Specifies the sequence of month, day, and year for date parsing
+
+SORTSIZE=MAX
+     Specifies the memory available for sorting operations
+
+MEMSIZE=4294967296
+     Specifies the total memory available
+
+THREADS
+     Specifies that SAS uses threaded processing if available
+
+BUFFERSIZE=8192
+     Specifies the batch size for processing
+
+CPUCOUNT=ACTUAL
+     Specifies how many processors concurrent processing may assume
+
+UTILLOC=WORK
+     Specifies the directory for spill files during sorting
+
+MERGENOBY=NOWARN
+     Controls behavior when MERGE is used without BY statement
+
+NOTES
+     Specifies whether notes are written to the log
+
+SOURCE
+     Specifies whether source statements are written to the log
+
+NOFULLSTIMER
+     Specifies whether each step's timing note reports the full per-step resource block
+
+NOSTIMER
+     Specifies whether each step's timing note reports real time and CPU time
+
+ERRORS=20
+     Specifies the maximum number of observations for which error messages print
+
+COMPRESS=NO
+     Specifies whether to compress output data sets
+
+ENCODING=UTF-8
+     Specifies the default character set encoding
+
+XCMD
+     Specifies whether host system commands are allowed
+
+XWAIT
+     Specifies whether to wait for host commands to complete
+
+TRAINLOC=
+     Specifies the location of text-analytics training data
+
+PRINTERPATH=
+     Specifies the destination printer for ODS PRINTER
+
+URL=
+     Specifies the base URL used by ODS HTML when generating relative references
+
+HTTPPROXY=
+     Specifies the HTTP proxy for outbound HTTP/HTTPS requests
+
+EMAILHOST=
+     Specifies the SMTP host for sending email
+
+EMAILID=
+     Specifies the email address used as the sender
+
+USER=
+     Specifies the current user name
+
+SSLCACERTDIR=
+     SSL trusted CA certificate directory
+
+SSLCALISTLOC=
+     SSL trusted CA certificate list file
+
+SSLCERTLOC=
+     SSL client certificate file
+
+SSLPVTKEYLOC=
+     SSL private key file
+
+LINESIZE=120
+     Specifies the line size for the SAS log and for SAS procedure output
+
+PAGESIZE=MAX
+     Specifies the number of lines that compose a page of the SAS log and SAS output
+
+DATE
+     Prints the date and time that the SAS program started
+
+ENGINE=PARQUET
+     Specifies the default storage engine for libraries
+
+CASHOST=
+     Specifies the CAS primary and backup host names that are associated with a CAS session
+
+CASPORT=0
+     Specifies the port to use when connecting to CAS
+
+NOTE: PROC OPTIONS: 39 option(s) displayed
+4
+5          proc print data=sashelp.baseball;run;
+NOTE: PROC PRINT data=SASHELP.BASEBALL
+
+NOTE: PROC PRINT completed: 68 observations printed, 24 variables
+
+NOTE: There were 68 observations read from the data set SASHELP.BASEBALL.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
